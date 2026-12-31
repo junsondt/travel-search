@@ -1,0 +1,26 @@
+{
+  "id": "travel-search",
+  "name": "差旅查询",
+  "version": "0.1.0",
+  "main": "index.ts",
+  "summary": "查机票、火车票和酒店的价格，给出飞猪预订链接",
+  "configSchema": {
+    "scope": "agent",
+    "fields": [
+      {
+        "key": "apiKey",
+        "label": "飞猪 API Key",
+        "type": "secret",
+        "required": true,
+        "placeholder": "在 flyai.open.fliggy.com 的控制台获取"
+      },
+      {
+        "key": "timeoutSeconds",
+        "label": "单次查询最多等几秒（5～60，不填则 20）",
+        "type": "number",
+        "required": false,
+        "default": 20
+      }
+    ]
+  }
+}

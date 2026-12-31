@@ -1,0 +1,5 @@
+node_modules/
+# 平台提供的接口声明，不随仓库分发
+types/
+*.tar.gz
+.env*
